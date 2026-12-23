@@ -1,0 +1,6 @@
+{
+  "name": "Abhi & Muskan",
+  "description": "Private romantic couple app for Abhishek & Muskan featuring love timeline, 7 sacred vows, shared love letter, notes, photo museum, polaroid booth, creative studio, 50-question quiz, scratch coupons, love wheel, memory match, catch hearts game, bucket list, and secret vault with royal certificate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

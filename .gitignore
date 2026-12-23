@@ -6,6 +6,12 @@ backup_original_v1
 backup_v2_before_v3
 backup_v3_0
 backup_v3_1
+backup_v3_2_web
+debug.keystore
+local.properties
+app/build
+.gradle
+*.apk
 *.zip
 *.bak
 *.ps1
